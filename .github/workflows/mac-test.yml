@@ -5,7 +5,7 @@ on:
 
 jobs:
   build-and-test:
-    runs-on: macos-14 # Бесплатный раннер на Apple Silicon (arm64)
+    runs-on: macos-15 #
 
     steps:
       - name: Скачать код из репозитория
