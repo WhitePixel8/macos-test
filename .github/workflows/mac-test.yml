@@ -1,0 +1,21 @@
+name: Test on macOS M1
+
+on:
+  workflow_dispatch: # Позволяет запускать проверку вручную кнопкой
+
+jobs:
+  build-and-test:
+    runs-on: macos-14 # Бесплатный раннер на Apple Silicon (arm64)
+
+    steps:
+      - name: Скачать код из репозитория
+        uses: actions/checkout@v4
+
+      - name: Проверить процессор и систему
+        run: |
+          uname -m
+          sw_vers
+
+      - name: Здесь ваши команды сборки/тестирования
+        run: |
+          echo "Запускаем тесты программы..."
